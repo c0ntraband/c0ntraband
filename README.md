@@ -1,52 +1,50 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=hey%2C+i'm+contraband+%F0%9F%91%8B;i+build+AI+that+talks+like+people;bots+%C2%B7+automation+%C2%B7+infra;junkie+addicted+to+automation+%E2%9A%A1;shipping+while+you+sleep+%F0%9F%8C%99" alt="typing intro" />
+<img src="./assets/banner.svg" alt="c0ntraband terminal banner" width="100%" />
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=00FF66&center=true&vCenter=true&width=760&lines=%24+.%2Fwhoami+%E2%86%92+contraband;building+AI+that+talks+like+real+humans;stealth+bots+%C2%B7+automation+%C2%B7+dark+infra;shipping+autonomous+daemons+while+you+sleep;if+it+can+be+automated%2C+it+will+be" alt="terminal typing" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/status-building-a78bfa?style=for-the-badge&labelColor=1a1b27" />
-<img src="https://img.shields.io/badge/AI-conversational-7dcfff?style=for-the-badge&labelColor=1a1b27" />
-<img src="https://img.shields.io/badge/stack-full-9ece6a?style=for-the-badge&labelColor=1a1b27" />
-<img src="https://komarev.com/ghpvc/?username=c0ntraband&style=for-the-badge&color=bb9af7&label=visitors" />
+<img src="https://img.shields.io/badge/ACCESS-GRANTED-00ff66?style=flat-square&labelColor=0a0f0b" alt="access granted" />
+<img src="https://img.shields.io/badge/OPS-AUTONOMOUS-abd200?style=flat-square&labelColor=0a0f0b" alt="autonomous ops" />
+<img src="https://img.shields.io/badge/AI-CONVERSATIONAL-00f0ff?style=flat-square&labelColor=0a0f0b" alt="conversational ai" />
+<img src="https://img.shields.io/badge/MODE-HEADLESS-68b587?style=flat-square&labelColor=0a0f0b" alt="headless mode" />
+<img src="https://komarev.com/ghpvc/?username=c0ntraband&style=flat-square&color=00ff66&label=HITS" alt="profile hits" />
 
 </div>
 
 ---
 
-### `> whoami`
+### `// 00 :: WHOAMI`
 
-```yaml
-name: contraband
-builds: conversational AI, chat automation, the dashboards that run it
-backend: Python · Go
-frontend: React · TypeScript
-infra: Docker · PostgreSQL · Redis · Linux · Caddy
-ai: LLM pipelines, prompt engineering, safety reads, cost tuning
-status: junkie, addicted to automation
-motto: if it can be automated, it will be
-```
+<div align="center">
+  <img src="./assets/dossier.svg" alt="c0ntraband system dossier" width="100%" />
+</div>
 
-### `> stack`
+### `// 01 :: ARSENAL`
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,go,ts,react,vite,fastapi,nodejs,docker,postgres,redis,linux,git,vscode&theme=dark&perline=13" alt="stack" />
 </p>
 
-### `> stats`
+### `// 02 :: TELEMETRY`
 
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="profile details" />
+  <img src="./profile-summary-card-output/merko/0-profile-details.svg" alt="profile details" />
 </p>
 <p align="center">
-  <img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="stats" />
-  <img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="most committed languages" />
+  <img height="180" src="./profile-summary-card-output/merko/3-stats.svg" alt="stats" />
+  <img height="180" src="./profile-summary-card-output/merko/2-most-commit-language.svg" alt="most committed languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=c0ntraband&theme=tokyonight&hide_border=true&background=1A1B27&ring=A78BFA&fire=7DCFFF&currStreakLabel=A78BFA" alt="streak" />
+  <img src="https://streak-stats.demolab.com?user=c0ntraband&background=0A0F0B&border=1B432B&stroke=1B432B&ring=00FF66&fire=00F0FF&currStreakNum=00FF66&sideNums=D7F5E1&currStreakLabel=ABD200&sideLabels=68B587&dates=5E8F70" alt="streak" />
 </p>
 
-### `> contributions`
+### `// 03 :: CONTRIBUTION GRID`
 
 <p align="center">
   <picture>
@@ -55,10 +53,12 @@ motto: if it can be automated, it will be
   </picture>
 </p>
 
+---
+
 <div align="center">
 
-```
- most of the good stuff lives in private repos ¯\_(ツ)_/¯
+```text
+[CLASSIFIED] // most of the good stuff lives in private repos ¯\_(ツ)_/¯
 ```
 
 </div>

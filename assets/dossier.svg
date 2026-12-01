@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 278" width="840" height="278" role="img" aria-label="c0ntraband system dossier">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070c09"/>
+      <stop offset="100%" stop-color="#0b130e"/>
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
+    .k { fill: #00ff66; font-weight: 700; }
+    .v { fill: #d7f5e1; }
+    .dim { fill: #5e8f70; }
+    .hi { fill: #abd200; }
+    .blink { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+  </style>
+
+  <!-- Outer Terminal Card -->
+  <rect x="2" y="2" width="836" height="274" rx="10" fill="url(#cardBg)" stroke="#1b432b" stroke-width="1.5"/>
+
+  <!-- Left Pane: Cyber Emblem + Identity -->
+  <rect x="16" y="16" width="218" height="246" rx="7" fill="#060a07" stroke="#163522" stroke-width="1"/>
+
+  <!-- Hexagonal Cyber Emblem -->
+  <g transform="translate(125, 108)">
+    <!-- Outer rotating-feel dashed hex ring -->
+    <polygon points="0,-64 55,-32 55,32 0,64 -55,32 -55,-32"
+             fill="none" stroke="#1b4d2e" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <!-- Inner solid glowing hex -->
+    <polygon points="0,-52 45,-26 45,26 0,52 -45,26 -45,-26"
+             fill="#0a1910" stroke="#00ff66" stroke-width="1.8" filter="url(#softGlow)"/>
+    <!-- Stylized Hood / Terminal Chevron Glyph -->
+    <path d="M -22 -14 L -6 0 L -22 14" fill="none" stroke="#00ff66" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="2" y1="14" x2="24" y2="14" stroke="#abd200" stroke-width="4" stroke-linecap="round"/>
+    <!-- Subtle inner tech ticks -->
+    <circle cx="0" cy="-37" r="2.2" fill="#00ff66"/>
+    <circle cx="0" cy="37" r="2.2" fill="#00ff66"/>
+    <circle cx="-32" cy="0" r="1.8" fill="#68b587"/>
+    <circle cx="32" cy="0" r="1.8" fill="#68b587"/>
+  </g>
+
+  <text x="125" y="198" class="mono" font-size="13" font-weight="700" fill="#00ff66" text-anchor="middle">root@c0ntraband</text>
+  <text x="125" y="216" class="mono dim" font-size="10.5" text-anchor="middle">uid=0(root) gid=0(ops)</text>
+
+  <!-- Terminal color swatches (classic neofetch flex) -->
+  <g transform="translate(53, 232)">
+    <rect x="0" y="0" width="16" height="8" rx="1.5" fill="#132a1c"/>
+    <rect x="21" y="0" width="16" height="8" rx="1.5" fill="#1f5c35"/>
+    <rect x="42" y="0" width="16" height="8" rx="1.5" fill="#32a858"/>
+    <rect x="63" y="0" width="16" height="8" rx="1.5" fill="#00ff66"/>
+    <rect x="84" y="0" width="16" height="8" rx="1.5" fill="#abd200"/>
+    <rect x="105" y="0" width="16" height="8" rx="1.5" fill="#00f0ff"/>
+    <rect x="126" y="0" width="16" height="8" rx="1.5" fill="#d7f5e1"/>
+  </g>
+
+  <!-- Right Pane: Neofetch / Dossier Readout -->
+  <text x="256" y="38" class="mono" font-size="12.5">
+    <tspan fill="#00ff66" font-weight="700">root@c0ntraband</tspan><tspan class="dim">:~# </tspan><tspan fill="#e8fff0">cat /etc/contraband.conf</tspan>
+  </text>
+  <line x1="256" y1="49" x2="818" y2="49" stroke="#1b432b" stroke-width="1"/>
+
+  <g class="mono" font-size="12.2">
+    <text x="256" y="74" class="k">handle</text>    <text x="336" y="74" class="dim">::</text> <text x="360" y="74"><tspan class="v">contraband </tspan><tspan class="dim">(0x43304E54524142414E44)</tspan></text>
+    <text x="256" y="98" class="k">builds</text>    <text x="336" y="98" class="dim">::</text> <text x="360" y="98" class="v">conversational AI, stealth bots &amp; control planes</text>
+    <text x="256" y="122" class="k">backend</text>  <text x="336" y="122" class="dim">::</text> <text x="360" y="122" class="v">Python · Go · FastAPI · Node.js</text>
+    <text x="256" y="146" class="k">frontend</text> <text x="336" y="146" class="dim">::</text> <text x="360" y="146" class="v">React · TypeScript · Vite</text>
+    <text x="256" y="170" class="k">infra</text>    <text x="336" y="170" class="dim">::</text> <text x="360" y="170" class="v">Docker · PostgreSQL · Redis · Linux · Caddy</text>
+    <text x="256" y="194" class="k">ai_ops</text>   <text x="336" y="194" class="dim">::</text> <text x="360" y="194" class="v">LLM pipelines · prompt eng · safety · cost tuning</text>
+    <text x="256" y="218" class="k">status</text>   <text x="336" y="218" class="dim">::</text> <text x="360" y="218" class="hi">addicted to automation // shipping daemons 24/7</text>
+    <text x="256" y="242" class="k">directive</text><text x="336" y="242" class="dim">::</text> <text x="360" y="242" fill="#00ff66">"if it can be automated, it will be"</text>
+  </g>
+
+  <!-- Active shell prompt at bottom -->
+  <text x="256" y="264" class="mono" font-size="11.5">
+    <tspan fill="#00ff66">root@c0ntraband</tspan><tspan class="dim">:~# </tspan>
+  </text>
+  <rect x="392" y="253" width="8" height="13" fill="#00ff66" class="blink"/>
+</svg>

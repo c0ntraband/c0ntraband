@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 232" width="840" height="232" role="img" aria-label="c0ntraband terminal banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060a08"/>
+      <stop offset="55%" stop-color="#0a0f0b"/>
+      <stop offset="100%" stop-color="#07110b"/>
+    </linearGradient>
+    <linearGradient id="scanBeam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00ff66" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00ff66" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#00ff66" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e8fff0"/>
+      <stop offset="45%" stop-color="#00ff66"/>
+      <stop offset="100%" stop-color="#abd200"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#00ff66" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" fill-opacity="0.24"/>
+    </pattern>
+    <filter id="glow" x="-15%" y="-30%" width="130%" height="160%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="winClip">
+      <rect x="2" y="2" width="836" height="228" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
+    .blink { animation: blink 1.05s steps(1) infinite; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    .beam { animation: scan 5.8s linear infinite; }
+    .glitch-c { animation: glitchC 4.4s infinite; }
+    .glitch-g { animation: glitchG 4.4s infinite; }
+    .rain1 { animation: drift 9s linear infinite; }
+    .rain2 { animation: drift 12s linear infinite; }
+
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes scan { 0% { transform: translateY(-40px); } 100% { transform: translateY(240px); } }
+    @keyframes drift { 0% { opacity: 0.10; } 50% { opacity: 0.24; } 100% { opacity: 0.10; } }
+    @keyframes glitchC {
+      0%, 88%, 100% { transform: translate(0, 0); opacity: 0; }
+      89% { transform: translate(-3px, 1px); opacity: 0.55; }
+      91% { transform: translate(2px, -1px); opacity: 0.35; }
+      92% { transform: translate(0, 0); opacity: 0; }
+    }
+    @keyframes glitchG {
+      0%, 88%, 100% { transform: translate(0, 0); opacity: 0; }
+      89% { transform: translate(3px, -1px); opacity: 0.50; }
+      91% { transform: translate(-2px, 1px); opacity: 0.30; }
+      92% { transform: translate(0, 0); opacity: 0; }
+    }
+  </style>
+
+  <!-- Terminal Frame -->
+  <rect x="2" y="2" width="836" height="228" rx="10" fill="url(#bgGrad)" stroke="#1b432b" stroke-width="1.5"/>
+
+  <g clip-path="url(#winClip)">
+    <!-- Subtle cyber grid -->
+    <rect x="2" y="34" width="836" height="196" fill="url(#grid)"/>
+
+    <!-- Background hex telemetry columns (subtle, non-distracting) -->
+    <g class="mono rain1" font-size="10" fill="#00ff66" opacity="0.22">
+      <text x="26" y="64">0x7F 45 4C 46</text>
+      <text x="26" y="82">0x90 90 48 89</text>
+      <text x="26" y="100">0xC3 0F 05 31</text>
+      <text x="26" y="118">0x50 48 31 D2</text>
+      <text x="26" y="136">0xDE AD BE EF</text>
+      <text x="26" y="154">0x00 FF 66 1A</text>
+      <text x="26" y="172">0x43 30 4E 54</text>
+    </g>
+    <g class="mono rain2" font-size="10" fill="#68b587" opacity="0.20" text-anchor="end">
+      <text x="814" y="64">SSH::ED25519</text>
+      <text x="814" y="82">PID::001337</text>
+      <text x="814" y="100">MEM::LOCKED</text>
+      <text x="814" y="118">NET::STEALTH</text>
+      <text x="814" y="136">BOT::DAEMON</text>
+      <text x="814" y="154">LLM::ONLINE</text>
+      <text x="814" y="172">TTL::INFINITE</text>
+    </g>
+
+    <!-- Animated CRT scanner beam -->
+    <rect class="beam" x="2" y="0" width="836" height="46" fill="url(#scanBeam)"/>
+
+    <!-- Top Terminal Chrome Bar -->
+    <rect x="2" y="2" width="836" height="32" fill="#0d1610"/>
+    <line x1="2" y1="34" x2="838" y2="34" stroke="#1b432b" stroke-width="1"/>
+    <circle cx="22" cy="18" r="4.5" fill="#1e3d29" stroke="#2d6a42" stroke-width="1"/>
+    <circle cx="38" cy="18" r="4.5" fill="#1e3d29" stroke="#2d6a42" stroke-width="1"/>
+    <circle cx="54" cy="18" r="4.5" fill="#00ff66" class="pulse"/>
+    <text x="72" y="22" class="mono" font-size="11.5" fill="#68b587">root@c0ntraband:~ — ssh -i ~/.ssh/id_ed25519</text>
+    <text x="818" y="22" class="mono" font-size="10.5" fill="#00ff66" opacity="0.78" text-anchor="end">[ ENCRYPTED · AES-256-GCM ]</text>
+
+    <!-- HUD Corner Brackets inside canvas -->
+    <path d="M 18 56 L 18 46 L 28 46 M 822 56 L 822 46 L 812 46 M 18 176 L 18 186 L 28 186 M 822 176 L 822 186 L 812 186"
+          fill="none" stroke="#00ff66" stroke-opacity="0.45" stroke-width="1.5"/>
+
+    <!-- Top micro prompt line -->
+    <text x="420" y="74" class="mono" font-size="11.5" fill="#68b587" text-anchor="middle" letter-spacing="2.5">
+      [ ACCESS GRANTED :: 0x43304E54524142414E44 ]
+    </text>
+
+    <!-- Glitching Centerpiece Wordmark -->
+    <g transform="translate(420, 128)" text-anchor="middle">
+      <text class="mono glitch-c" font-size="54" font-weight="800" letter-spacing="10" fill="#00f0ff">C0NTRABAND</text>
+      <text class="mono glitch-g" font-size="54" font-weight="800" letter-spacing="10" fill="#abd200">C0NTRABAND</text>
+      <text class="mono" font-size="54" font-weight="800" letter-spacing="10" fill="url(#titleGrad)" filter="url(#glow)">C0NTRABAND</text>
+    </g>
+    <rect x="640" y="92" width="13" height="39" rx="1.5" fill="#00ff66" class="blink"/>
+
+    <!-- Subtitle -->
+    <text x="420" y="162" class="mono" font-size="12.5" fill="#a7e3bc" text-anchor="middle" letter-spacing="1.4">
+      AUTONOMOUS AI  //  STEALTH AUTOMATION  //  DARK INFRASTRUCTURE
+    </text>
+
+    <!-- Bottom Telemetry Strip -->
+    <rect x="2" y="196" width="836" height="34" fill="#0c140f"/>
+    <line x1="2" y1="196" x2="838" y2="196" stroke="#1b432b" stroke-width="1"/>
+    <circle cx="22" cy="213" r="3.5" fill="#00ff66" class="pulse"/>
+    <text x="34" y="217" class="mono" font-size="11" fill="#00ff66">SYS.ONLINE</text>
+    <text x="128" y="217" class="mono" font-size="11" fill="#68b587">|  NODE: RO-EU  |  DAEMONS: ACTIVE  |  SHELL: /bin/zsh</text>
+    <text x="818" y="217" class="mono" font-size="11" fill="#abd200" text-anchor="end">"if it can be automated, it will be"</text>
+
+    <!-- Subtle CRT scanlines overlay -->
+    <rect x="2" y="34" width="836" height="196" fill="url(#scanlines)"/>
+  </g>
+</svg>
