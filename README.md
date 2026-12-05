@@ -1,5 +1,7 @@
-<img src="./assets/banner.svg" width="100%" alt="C0NTRABAND on a cream and vermilion signal print" />
+<img src="./assets/banner.svg" width="100%" alt="C0NTRABAND in pixel lettering beside a temple under a yellow moon. The console runs GOD() and returns 0." />
 
-I build conversational AI and automate things that were doing fine before I got here. Somewhere a shell script is wearing my face.
+Tiny programs. Pixel worlds.
 
-[AlgorithmTrainer](https://github.com/c0ntraband/AlgorithmTrainer) — algorithm practice in the browser.
+I asked God for a spec. He returned `0`, so I shipped it.
+
+[AlgorithmTrainer](https://github.com/c0ntraband/AlgorithmTrainer)
