@@ -1,8 +1,5 @@
 <img src="./assets/banner.svg" width="100%" alt="C0NTRABAND on a cream and vermilion signal print" />
 
-Automation, conversational AI, and the occasional detour into digital logic.
+I build conversational AI and automate things that were doing fine before I got here. Somewhere a shell script is wearing my face.
 
-### Selected work
-
-- [AlgorithmTrainer](https://github.com/c0ntraband/AlgorithmTrainer) — a browser-based algorithm practice lab.
-- [dc-alu-project](https://github.com/c0ntraband/dc-alu-project) — an 8-bit ALU simulator written in Verilog.
+[AlgorithmTrainer](https://github.com/c0ntraband/AlgorithmTrainer) — algorithm practice in the browser.
